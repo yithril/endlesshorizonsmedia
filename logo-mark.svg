@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Endless Horizons Media logo">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1e2a4a"/>
+      <stop offset="0.45" stop-color="#3c4f7c"/>
+      <stop offset="0.82" stop-color="#e8956b"/>
+      <stop offset="1" stop-color="#f6d39a"/>
+    </linearGradient>
+    <clipPath id="disc"><circle cx="64" cy="64" r="60"/></clipPath>
+  </defs>
+  <g clip-path="url(#disc)">
+    <rect width="128" height="82" fill="url(#sky)"/>
+    <circle cx="84" cy="82" r="22" fill="#fff1cf"/>
+    <rect y="82" width="128" height="46" fill="#1e2a4a"/>
+    <path d="M66 92 H102 M72 100 H96 M78 108 H90" stroke="#f6d39a" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+    <path transform="translate(-14 0)" d="M63 30 V78" stroke="#1e2a4a" stroke-width="2.5"/>
+    <path transform="translate(-14 0)" d="M66 32 L66 74 L90 74 Z" fill="#fbf8f3"/>
+    <path transform="translate(-14 0)" d="M60 40 L60 74 L40 74 Z" fill="#fbf8f3"/>
+    <path transform="translate(-14 0)" d="M36 77 H92 L84 87 H44 Z" fill="#c8623a"/>
+  </g>
+  <circle cx="64" cy="64" r="60" fill="none" stroke="#1e2a4a" stroke-width="4"/>
+</svg>

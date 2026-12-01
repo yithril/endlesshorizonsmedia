@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Endless Horizons Media | Stories, skills, and games worth learning</title>
+  <meta name="description" content="Endless Horizons Media builds learning experiences: children's comics, technology training, Go instruction and books, and AI language tutoring.">
+  <link rel="icon" type="image/svg+xml" href="logo-mark.svg">
+  <link rel="canonical" href="https://endlesshorizonsmedia.co/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1b2236;
+      --muted: #5a6378;
+      --paper: #fbf8f3;
+      --card: #ffffff;
+      --line: #e7e1d6;
+      --dawn-1: #1e2a4a;
+      --dawn-2: #3c4f7c;
+      --dawn-3: #e8956b;
+      --dawn-4: #f6d39a;
+      --accent: #c8623a;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header */
+    header {
+      position: absolute; top: 0; left: 0; right: 0; z-index: 2;
+      padding: 20px 0;
+    }
+    header .wrap { display: flex; justify-content: space-between; align-items: center; }
+    .logo {
+      font-family: "Fraunces", serif; font-weight: 700; font-size: 1.15rem;
+      color: #fff; text-decoration: none; letter-spacing: 0.01em;
+      display: flex; align-items: center; gap: 10px;
+    }
+    nav a {
+      color: rgba(255,255,255,0.85); text-decoration: none; font-size: 0.95rem;
+      margin-left: 22px; font-weight: 500;
+    }
+    nav a:hover { color: #fff; }
+
+    /* Hero */
+    .hero {
+      position: relative; overflow: hidden;
+      background: linear-gradient(180deg, var(--dawn-1) 0%, var(--dawn-2) 45%, var(--dawn-3) 82%, var(--dawn-4) 100%);
+      color: #fff; padding: 160px 0 140px;
+    }
+    .hero::after {
+      content: ""; position: absolute; left: -10%; right: -10%; bottom: -1px; height: 90px;
+      background: var(--paper);
+      border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+    }
+    .sun {
+      position: absolute; width: 220px; height: 220px; border-radius: 50%;
+      right: 12%; bottom: 40px;
+      background: radial-gradient(circle, #fff1cf 0%, #f8c98a 55%, rgba(248,201,138,0) 72%);
+      opacity: 0.9;
+    }
+    .hero h1 {
+      font-family: "Fraunces", serif; font-weight: 700;
+      font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1.08; max-width: 760px;
+      position: relative; z-index: 1;
+    }
+    .hero p {
+      font-size: clamp(1.05rem, 2.2vw, 1.25rem); max-width: 600px;
+      margin-top: 22px; color: rgba(255,255,255,0.9); position: relative; z-index: 1;
+    }
+    .btn {
+      display: inline-block; margin-top: 34px; padding: 13px 26px; border-radius: 999px;
+      background: #fff; color: var(--dawn-1); font-weight: 600; text-decoration: none;
+      position: relative; z-index: 1; transition: transform .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+
+    /* Sections */
+    section { padding: 80px 0; }
+    .eyebrow {
+      text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.78rem;
+      font-weight: 600; color: var(--accent);
+    }
+    h2 {
+      font-family: "Fraunces", serif; font-size: clamp(1.8rem, 4vw, 2.5rem);
+      line-height: 1.15; margin-top: 8px;
+    }
+    .lead { color: var(--muted); font-size: 1.1rem; max-width: 680px; margin-top: 16px; }
+
+    /* Brands */
+    .grid {
+      display: grid; gap: 22px; margin-top: 44px;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      padding: 28px; display: flex; flex-direction: column;
+    }
+    .badge {
+      width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center;
+      font-family: "Fraunces", serif; font-weight: 700; font-size: 1.1rem; color: #fff;
+      margin-bottom: 18px;
+    }
+    .card h3 { font-size: 1.2rem; font-weight: 600; }
+    .tag { font-size: 0.85rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
+    .card p { color: var(--muted); margin-top: 12px; flex: 1; }
+    .card a.more {
+      margin-top: 18px; font-weight: 600; text-decoration: none; color: var(--dawn-2);
+    }
+    .card a.more:hover { text-decoration: underline; }
+    .soon {
+      margin-top: 18px; font-size: 0.85rem; font-weight: 600; color: var(--muted);
+      background: #f2ede4; border-radius: 999px; padding: 4px 12px; align-self: flex-start;
+    }
+
+    /* Approach */
+    .approach { background: #f3eee5; }
+    .pillars {
+      display: grid; gap: 28px; margin-top: 40px;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    }
+    .pillar h3 { font-family: "Fraunces", serif; font-size: 1.25rem; }
+    .pillar p { color: var(--muted); margin-top: 8px; }
+
+    /* Contact */
+    .contact-box {
+      background: var(--dawn-1); color: #fff; border-radius: 22px;
+      padding: 48px; display: grid; gap: 30px;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    }
+    .contact-box h2 { color: #fff; }
+    .contact-box .lead { color: rgba(255,255,255,0.8); }
+    .contact-list { list-style: none; align-self: center; }
+    .contact-list li { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,0.15); }
+    .contact-list li:last-child { border-bottom: none; }
+    .contact-list span {
+      display: block; font-size: 0.78rem; text-transform: uppercase;
+      letter-spacing: 0.12em; color: var(--dawn-4);
+    }
+
+    footer { padding: 36px 0 48px; color: var(--muted); font-size: 0.9rem; }
+    footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+
+    @media (max-width: 600px) {
+      nav { display: none; }
+      .hero { padding: 120px 0 120px; }
+      .sun { width: 150px; height: 150px; right: -20px; }
+      .contact-box { padding: 32px 24px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <a href="#" class="logo"><img src="logo-mark.svg" alt="" width="36" height="36">Endless Horizons Media</a>
+      <nav>
+        <a href="#brands">What we make</a>
+        <a href="#approach">Approach</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="sun" aria-hidden="true"></div>
+    <div class="wrap">
+      <h1>Stories, skills, and games worth learning.</h1>
+      <p>Endless Horizons Media creates learning experiences for kids and adults: comics, courses, books, and tools that make hard things approachable.</p>
+      <a href="#brands" class="btn">See what we make</a>
+    </div>
+  </section>
+
+  <section id="brands">
+    <div class="wrap">
+      <div class="eyebrow">What we make</div>
+      <h2>Four ways to keep learning</h2>
+      <p class="lead">Each of our brands teaches something different. All of them start from the same idea: people learn best by doing, playing, and following a good story.</p>
+
+      <div class="grid">
+        <article class="card">
+          <div class="badge" style="background:#c8623a;">JM</div>
+          <h3>Journey to the Middle Kingdom</h3>
+          <div class="tag">Children's comics</div>
+          <p>An illustrated comic series for young readers, with adventure, culture, and the game of Go woven into the story.</p>
+          <a class="more" href="https://jmkcomic.com">Visit jmkcomic.com &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div class="badge" style="background:#3c4f7c;">CC</div>
+          <h3>Coding Your Career</h3>
+          <div class="tag">Technology training</div>
+          <p>Hands-on online training for people building careers in software, cloud, and AI, taught by a working engineer and bootcamp instructor.</p>
+          <a class="more" href="https://codingyourcareer.com">Visit codingyourcareer.com &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div class="badge" style="background:#2f6b5a;">SG</div>
+          <h3>Sunday Go Lessons</h3>
+          <div class="tag">Go instruction and books</div>
+          <p>Lessons, courses, and books on the ancient board game of Go, from your first game to dan-level play.</p>
+          <a class="more" href="https://sundaygolessons.com">Visit sundaygolessons.com &rarr;</a>
+        </article>
+
+        <article class="card">
+          <div class="badge" style="background:#8a5fb0;">PF</div>
+          <h3>PocketFluent</h3>
+          <div class="tag">Language learning</div>
+          <p>An AI voice tutor that lets you practice real conversations in a new language, anytime, right from your phone.</p>
+          <span class="soon">Coming soon to pocketfluent.ai</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="approach" class="approach">
+    <div class="wrap">
+      <div class="eyebrow">Our approach</div>
+      <h2>Learning that sticks</h2>
+      <div class="pillars">
+        <div class="pillar">
+          <h3>Learn by doing</h3>
+          <p>Less lecture, more practice. Every product puts the learner's hands on the real thing as early as possible.</p>
+        </div>
+        <div class="pillar">
+          <h3>Teach through story</h3>
+          <p>Characters, games, and real-world examples give new ideas somewhere to live.</p>
+        </div>
+        <div class="pillar">
+          <h3>Built by a teacher</h3>
+          <p>Two decades of teaching kids and adults, from classrooms to coding bootcamps, shape everything we make.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="contact-box">
+        <div>
+          <div class="eyebrow" style="color:var(--dawn-4);">Contact</div>
+          <h2>Get in touch</h2>
+          <p class="lead">For partnerships, licensing, training engagements, or press, reach out directly.</p>
+        </div>
+        <ul class="contact-list">
+          <!-- TODO: fill these in so they match your D-U-N-S listing exactly -->
+          <li><span>Email</span><a href="mailto:info@endlesshorizonsmedia.co">info@endlesshorizonsmedia.co</a></li>
+          <li><span>Phone</span>[(000) 000-0000]</li>
+          <li><span>Mailing address</span>41000 Woodward Ave, Suite 350<br>Bloomfield Hills, MI 48304</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div>&copy; <span id="yr">2026</span> Endless Horizons Media LLC. All rights reserved.</div>
+      <div>Journey to the Middle Kingdom &middot; Coding Your Career &middot; Sunday Go Lessons &middot; PocketFluent</div>
+    </div>
+  </footer>
+
+  <script>document.getElementById("yr").textContent = new Date().getFullYear();</script>
+</body>
+</html>
